@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/rumahcoklat/super-strikers/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/rumahcoklat/super-strikers/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
+An entry for the [Make the best soccer game bounty](https://make.fun/bounty/best-soccer-game-20261207-1600) on make.fun.
+
 # Super Strikers — Mini Soccer Cup
 
 A complete, polished arcade soccer game that runs in any desktop browser
